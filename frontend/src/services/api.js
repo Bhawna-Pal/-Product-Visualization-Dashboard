@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://product-visualization-dashboard.onrender.com/api",
+  baseURL: import.meta.env.VITE_API_URL + "/api",
 });
 
 export default API;
